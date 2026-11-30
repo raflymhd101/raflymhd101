@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**29 November 2026**
+**30 November 2026**
 
-> Always remember you are braver than you believe, stronger than you seem, smarter than you think and twice as beautiful as you'd ever imagined. Yesterday I was clever, so I wanted to change the world. Today I am wise, so I am changing myself.
-> - *Rumi*
+> Music Was My Refuge. I Could Crawl Into The Space Between The Notes And Curl My Back To Loneliness.
+> - *Maya Angelou*
 
 <!--End:quote-->
