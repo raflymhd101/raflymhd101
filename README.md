@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**30 November 2026**
+**01 December 2026**
 
-> Music Was My Refuge. I Could Crawl Into The Space Between The Notes And Curl My Back To Loneliness.
-> - *Maya Angelou*
+> It's just a job. Grass grows, birds fly, waves pound the sand. I beat people up.
+> - *Muhammad Ali*
 
 <!--End:quote-->
