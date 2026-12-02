@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**01 December 2026**
+**02 December 2026**
 
-> It's just a job. Grass grows, birds fly, waves pound the sand. I beat people up.
-> - *Muhammad Ali*
+> Be motivated like the falcon, hunt gloriously. Be magnificent as the leopard, fight to win. Spend less time with nightingales and peacocks. One is all talk, the other only color.
+> - *Rumi*
 
 <!--End:quote-->
