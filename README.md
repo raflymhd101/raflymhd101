@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**03 December 2026**
+**04 December 2026**
 
-> Be motivated like the falcon, hunt gloriously. Be magnificent as the leopard, fight to win. Spend less time with nightingales and peacocks. One is all talk, the other only color.
+> You were born with wings, why prefer to crawl through life?
 > - *Rumi*
 
 <!--End:quote-->
