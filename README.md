@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**04 December 2026**
+**05 December 2026**
 
-> You were born with wings, why prefer to crawl through life?
-> - *Rumi*
+> As We Express Our Gratitude, We Must Never Forget That The Highest Appreciation Is Not To Utter Words, But To Live By Them.
+> - *John F. Kennedy*
 
 <!--End:quote-->
