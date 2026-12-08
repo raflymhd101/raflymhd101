@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**07 December 2026**
+**08 December 2026**
 
-> We Make A Living By What We Get, But We Make A Life By What We Give.
-> - *Winston Churchill*
+> Intellectual Property Has The Shelf Life Of A Banana.
+> - *Bill Gates*
 
 <!--End:quote-->
