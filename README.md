@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**08 December 2026**
+**09 December 2026**
 
-> Intellectual Property Has The Shelf Life Of A Banana.
-> - *Bill Gates*
+> An alert and learned man will take advice from any event.
+> - *Ali ibn Abi Talib (R.A)*
 
 <!--End:quote-->
