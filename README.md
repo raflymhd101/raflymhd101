@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**09 December 2026**
+**10 December 2026**
 
-> An alert and learned man will take advice from any event.
-> - *Ali ibn Abi Talib (R.A)*
+> The Whole Of Science Is Nothing More Than A Refinement Of Everyday Thinking.
+> - *Albert Einstein*
 
 <!--End:quote-->
