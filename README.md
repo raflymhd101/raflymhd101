@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**11 December 2026**
+**12 December 2026**
 
-> The best companion and helper is admirable morals.
-> - *Ali ibn Abi Talib (R.A)*
+> You cannot change your future, but you can change your habits, and surely your habits will change your future.
+> - *Abdul Kalam*
 
 <!--End:quote-->
