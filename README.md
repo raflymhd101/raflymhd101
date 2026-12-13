@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**12 December 2026**
+**13 December 2026**
 
-> You cannot change your future, but you can change your habits, and surely your habits will change your future.
-> - *Abdul Kalam*
+> I searched for God and found only myself. I searched for myself and found only God.
+> - *Rumi*
 
 <!--End:quote-->
