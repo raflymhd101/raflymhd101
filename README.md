@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**13 December 2026**
+**14 December 2026**
 
-> I searched for God and found only myself. I searched for myself and found only God.
-> - *Rumi*
+> Believe You Can And You'Re Halfway There.
+> - *Theodore Roosevelt*
 
 <!--End:quote-->
