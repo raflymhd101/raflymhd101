@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**14 December 2026**
+**15 December 2026**
 
-> Believe You Can And You'Re Halfway There.
-> - *Theodore Roosevelt*
+> Failure Is A Detour, Not A Dead-End Street.
+> - *Zig Ziglar*
 
 <!--End:quote-->
