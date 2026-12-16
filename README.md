@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**15 December 2026**
+**16 December 2026**
 
-> Failure Is A Detour, Not A Dead-End Street.
-> - *Zig Ziglar*
+> The world is darkness; knowledge is light; but knowledge without truth is a mere shadow.
+> - *Ali ibn Abi Talib (R.A)*
 
 <!--End:quote-->
