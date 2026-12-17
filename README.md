@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**16 December 2026**
+**17 December 2026**
 
-> The world is darkness; knowledge is light; but knowledge without truth is a mere shadow.
+> Happiness comes towards those which believe in him.
 > - *Ali ibn Abi Talib (R.A)*
 
 <!--End:quote-->
