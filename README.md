@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**17 December 2026**
+**18 December 2026**
 
-> Happiness comes towards those which believe in him.
-> - *Ali ibn Abi Talib (R.A)*
+> The Price Of Greatness Is Responsibility.
+> - *Winston Churchill*
 
 <!--End:quote-->
