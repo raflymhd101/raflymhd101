@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**18 December 2026**
+**19 December 2026**
 
-> The Price Of Greatness Is Responsibility.
-> - *Winston Churchill*
+> He Who Learns But Does Not Think, Is Lost. He Who Thinks But Does Not Learn Is In Great Danger.
+> - *Confucius*
 
 <!--End:quote-->
