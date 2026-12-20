@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**19 December 2026**
+**20 December 2026**
 
-> He Who Learns But Does Not Think, Is Lost. He Who Thinks But Does Not Learn Is In Great Danger.
-> - *Confucius*
+> Set your life on fire. Seek those who fan your flames.
+> - *Rumi*
 
 <!--End:quote-->
