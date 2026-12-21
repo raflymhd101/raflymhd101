@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**20 December 2026**
+**21 December 2026**
 
-> Set your life on fire. Seek those who fan your flames.
+> O Love, O pure deep Love, be here, be now, be all...
 > - *Rumi*
 
 <!--End:quote-->
