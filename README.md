@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**21 December 2026**
+**22 December 2026**
 
-> O Love, O pure deep Love, be here, be now, be all...
-> - *Rumi*
+> A Compliment Is Something Like A Kiss Through A Veil.
+> - *Victor Hugo*
 
 <!--End:quote-->
