@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**22 December 2026**
+**23 December 2026**
 
-> A Compliment Is Something Like A Kiss Through A Veil.
-> - *Victor Hugo*
+> The criterion of action is that todays work should not be deferred till the following day.
+> - *Umar ibn Al-Khattāb (R.A)*
 
 <!--End:quote-->
