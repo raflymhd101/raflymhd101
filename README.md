@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**23 December 2026**
+**24 December 2026**
 
-> The criterion of action is that todays work should not be deferred till the following day.
-> - *Umar ibn Al-Khattāb (R.A)*
+> Whether you love God or you love a human being, if you love enough you will come into the presence of Love itself.
+> - *Rumi*
 
 <!--End:quote-->
