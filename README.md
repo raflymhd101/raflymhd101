@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**24 December 2026**
+**25 December 2026**
 
-> Whether you love God or you love a human being, if you love enough you will come into the presence of Love itself.
-> - *Rumi*
+> Men Occasionally Stumble Over The Truth, But Most Of Them Pick Themselves Up And Hurry Off As If Nothing Had Happened.
+> - *Winston Churchill*
 
 <!--End:quote-->
