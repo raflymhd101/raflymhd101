@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**26 December 2026**
+**27 December 2026**
 
-> These pains you feel are messengers. Listen to them.
-> - *Rumi*
+> We Have Always Found The Irish A Bit Odd. They Refuse To Be English.
+> - *Winston Churchill*
 
 <!--End:quote-->
