@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**28 December 2026**
+**29 December 2026**
 
-> What Doesn'T Kill Us Makes Us Stronger.
-> - *Friedrich Nietzsche*
+> He That Rises Late Must Trot All Day.
+> - *Benjamin Franklin*
 
 <!--End:quote-->
