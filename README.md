@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**31 December 2026**
+**01 January 2027**
 
-> The bird is powered by its own life and by its motivation.
-> - *Abdul Kalam*
+> I Was Not Created To Be Occupied By Eating Delicious Foods Like Tied Up Cattle.
+> - *Ali Ibn Abi Talib*
 
 <!--End:quote-->
