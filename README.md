@@ -1,8 +1,8 @@
 <!--Start:quote-->
 
-**01 January 2027**
+**02 January 2027**
 
-> I Was Not Created To Be Occupied By Eating Delicious Foods Like Tied Up Cattle.
-> - *Ali Ibn Abi Talib*
+> As you start to walk on the way, the way appears.
+> - *Rumi*
 
 <!--End:quote-->
